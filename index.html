@@ -1,0 +1,1142 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>VGU Smart Student Management System</title>
+
+    <meta name="description"
+          content="VGU Smart Student Management System is a web-based platform for managing student records, marks, grades, results, reports and academic performance.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF LIBRARY -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- ==================================================
+     ADMIN LOGIN
+================================================== -->
+
+<div id="loginPage">
+
+    <div class="login-box">
+
+        <div class="login-icon">
+            🔐
+        </div>
+
+        <h2>Admin Login</h2>
+
+        <p class="login-subtitle">
+            VGU Smart Student Management System
+        </p>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Enter Username"
+            required
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter Password"
+            required
+        >
+
+        <button
+            type="button"
+            onclick="adminLogin()"
+        >
+            Login
+        </button>
+
+        <p id="loginMessage"></p>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================================
+     DASHBOARD
+================================================== -->
+
+<div id="dashboard" style="display: none;">
+
+
+<!-- ==================================================
+     HEADER
+================================================== -->
+
+<header class="main-header">
+
+    <div class="header-content">
+
+        <div>
+
+            <h1>
+                VGU Smart Student Management System
+            </h1>
+
+            <p>
+                Manage Student Records Easily
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==================================================
+         NAVIGATION
+    ================================================== -->
+
+    <nav class="navbar">
+
+        <button
+            type="button"
+            onclick="goToSection('dashboardTop')"
+        >
+            🏠 Dashboard
+        </button>
+
+        <button
+            type="button"
+            onclick="goToSection('studentForm')"
+        >
+            ➕ Add Student
+        </button>
+
+        <button
+            type="button"
+            onclick="goToSection('studentListHeading')"
+        >
+            👨‍🎓 Student List
+        </button>
+
+        <button
+            type="button"
+            onclick="goToSection('result-summary')"
+        >
+            📊 Results
+        </button>
+
+    </nav>
+
+</header>
+
+
+<!-- ==================================================
+     LOGOUT
+================================================== -->
+
+<div class="logout-section">
+
+    <button
+        type="button"
+        onclick="adminLogout()"
+        class="logout-button"
+    >
+        🚪 Logout
+    </button>
+
+</div>
+
+
+<!-- ==================================================
+     MAIN
+================================================== -->
+
+<main id="dashboardTop">
+
+
+<!-- ==================================================
+     DASHBOARD TITLE
+================================================== -->
+
+<section class="dashboard-title">
+
+    <h2>
+        Student Registration
+    </h2>
+
+    <p>
+        Manage and monitor student academic records
+    </p>
+
+</section>
+
+
+<!-- ==================================================
+     DASHBOARD STATISTICS
+================================================== -->
+
+<section class="dashboard-section">
+
+    <div class="stats-container">
+
+
+        <!-- TOTAL -->
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                👥
+            </div>
+
+            <h3>
+                Total Students
+            </h3>
+
+            <p id="totalStudents">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- CSE -->
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                💻
+            </div>
+
+            <h3>
+                CSE
+            </h3>
+
+            <p id="cseStudents">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- ECE -->
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                📡
+            </div>
+
+            <h3>
+                ECE
+            </h3>
+
+            <p id="eceStudents">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- ME -->
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                ⚙️
+            </div>
+
+            <h3>
+                ME
+            </h3>
+
+            <p id="meStudents">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- CIVIL -->
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                🏗️
+            </div>
+
+            <h3>
+                Civil
+            </h3>
+
+            <p id="civilStudents">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- EEE -->
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                ⚡
+            </div>
+
+            <h3>
+                EEE
+            </h3>
+
+            <p id="eeeStudents">
+                0
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- TOTAL STUDENTS BAR -->
+
+    <div id="studentCount" class="student-count">
+
+        Total Students: 0
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     RESULT SUMMARY
+================================================== -->
+
+<section
+    class="result-summary"
+    id="result-summary"
+>
+
+    <div class="section-heading">
+
+        <h2>
+            Result Summary
+        </h2>
+
+        <p>
+            Overall student result statistics
+        </p>
+
+    </div>
+
+
+    <div class="summary-container">
+
+
+        <!-- PASSED -->
+
+        <div class="summary-card">
+
+            <div class="summary-icon">
+                ✅
+            </div>
+
+            <h3>
+                Passed Students
+            </h3>
+
+            <p id="passedStudents">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- FAILED -->
+
+        <div class="summary-card">
+
+            <div class="summary-icon">
+                ❌
+            </div>
+
+            <h3>
+                Failed Students
+            </h3>
+
+            <p id="failedStudents">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- AVERAGE -->
+
+        <div class="summary-card">
+
+            <div class="summary-icon">
+                📈
+            </div>
+
+            <h3>
+                Average Marks
+            </h3>
+
+            <p id="averageMarks">
+                0
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     OVERALL PERFORMANCE
+================================================== -->
+
+<section class="performance-section">
+
+    <div class="section-heading">
+
+        <h2>
+            Overall Performance
+        </h2>
+
+        <p>
+            Academic performance overview
+        </p>
+
+    </div>
+
+
+    <div class="performance-container">
+
+
+        <!-- HIGHEST -->
+
+        <div class="performance-card">
+
+            <div class="performance-icon">
+                🏆
+            </div>
+
+            <h3>
+                Highest Marks
+            </h3>
+
+            <p id="highestMarks">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- LOWEST -->
+
+        <div class="performance-card">
+
+            <div class="performance-icon">
+                📉
+            </div>
+
+            <h3>
+                Lowest Marks
+            </h3>
+
+            <p id="lowestMarks">
+                0
+            </p>
+
+        </div>
+
+
+        <!-- TOP STUDENT -->
+
+        <div class="performance-card">
+
+            <div class="performance-icon">
+                🥇
+            </div>
+
+            <h3>
+                Top Student
+            </h3>
+
+            <p id="topStudent">
+                -
+            </p>
+
+        </div>
+
+
+        <!-- PASS PERCENTAGE -->
+
+        <div class="performance-card">
+
+            <div class="performance-icon">
+                🎯
+            </div>
+
+            <h3>
+                Pass Percentage
+            </h3>
+
+            <p id="passPercentage">
+                0%
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     CHARTS
+================================================== -->
+
+<section class="charts-wrapper">
+
+
+    <!-- RESULT CHART -->
+
+    <div class="chart-section">
+
+        <div class="section-heading">
+
+            <h2>
+                Student Result Chart
+            </h2>
+
+            <p>
+                Passed and failed student comparison
+            </p>
+
+        </div>
+
+        <div class="chart-container">
+
+            <canvas
+                id="resultChart"
+                width="500"
+                height="300"
+            ></canvas>
+
+        </div>
+
+    </div>
+
+
+    <!-- COURSE CHART -->
+
+    <div class="chart-section">
+
+        <div class="section-heading">
+
+            <h2>
+                Course Wise Student Chart
+            </h2>
+
+            <p>
+                Student distribution according to course
+            </p>
+
+        </div>
+
+        <div class="chart-container">
+
+            <canvas
+                id="courseChart"
+                width="700"
+                height="300"
+            ></canvas>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==================================================
+     ADD STUDENT
+================================================== -->
+
+<section class="form-section">
+
+    <form id="studentForm">
+
+        <div class="section-heading">
+
+            <h2>
+                Add Student
+            </h2>
+
+            <p>
+                Enter student information below
+            </p>
+
+        </div>
+
+
+        <!-- NAME -->
+
+        <div class="form-group">
+
+            <label for="name">
+                Student Name:
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter student name"
+                minlength="2"
+                required
+            >
+
+        </div>
+
+
+        <!-- ROLL -->
+
+        <div class="form-group">
+
+            <label for="roll">
+                Roll Number:
+            </label>
+
+            <input
+                type="text"
+                id="roll"
+                placeholder="Enter roll number"
+                required
+            >
+
+        </div>
+
+
+        <!-- COURSE -->
+
+        <div class="form-group">
+
+            <label for="course">
+                Course:
+            </label>
+
+            <select
+                id="course"
+                required
+            >
+
+                <option value="">
+                    Select Course
+                </option>
+
+                <option value="B.TECH(CSE)">
+                    B.TECH(CSE)
+                </option>
+
+                <option value="B.TECH(ECE)">
+                    B.TECH(ECE)
+                </option>
+
+                <option value="B.TECH(ME)">
+                    B.TECH(ME)
+                </option>
+
+                <option value="B.TECH(CIVIL)">
+                    B.TECH(CIVIL)
+                </option>
+
+                <option value="B.TECH(EEE)">
+                    B.TECH(EEE)
+                </option>
+
+                <option value="MCA">
+                    MCA
+                </option>
+
+                <option value="BCA">
+                    BCA
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- EMAIL -->
+
+        <div class="form-group">
+
+            <label for="email">
+                Email:
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter email"
+                required
+            >
+
+        </div>
+
+
+        <!-- PHONE -->
+
+        <div class="form-group">
+
+            <label for="phone">
+                Phone:
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter 10 digit phone number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                minlength="10"
+                required
+            >
+
+        </div>
+
+
+        <!-- MARKS -->
+
+        <div class="form-group">
+
+            <label for="marks">
+                Marks:
+            </label>
+
+            <input
+                type="number"
+                id="marks"
+                placeholder="Enter marks (0-100)"
+                min="0"
+                max="100"
+                step="1"
+                required
+            >
+
+        </div>
+
+
+        <!-- SUBMIT -->
+
+        <button
+            type="submit"
+            id="submitButton"
+            class="primary-button"
+        >
+            Register Student
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- REGISTERED STUDENT DETAILS -->
+
+<div id="studentDetails"></div>
+
+
+<!-- ==================================================
+     STUDENT LIST
+================================================== -->
+
+<section class="student-list-section">
+
+
+    <div class="section-heading">
+
+        <h2 id="studentListHeading">
+            Student List
+        </h2>
+
+        <p>
+            Search, filter, sort and manage student records
+        </p>
+
+    </div>
+
+
+    <!-- ==================================================
+         SEARCH & ACTION BUTTONS
+    ================================================== -->
+
+    <div class="searchBox">
+
+
+        <!-- SEARCH -->
+
+        <div class="search-group">
+
+            <input
+                type="text"
+                id="searchStudent"
+                placeholder="Search by name or roll number"
+                oninput="searchStudent()"
+            >
+
+            <button
+                type="button"
+                onclick="searchStudent()"
+            >
+                🔍 Search
+            </button>
+
+        </div>
+
+
+        <!-- SHOW ALL -->
+
+        <button
+            type="button"
+            onclick="displayStudents()"
+        >
+            👁️ Show All
+        </button>
+
+
+        <!-- CLEAR ALL -->
+
+        <button
+            type="button"
+            onclick="clearAllStudents()"
+        >
+            🗑️ Clear All Students
+        </button>
+
+
+        <!-- EXPORT -->
+
+        <button
+            type="button"
+            onclick="exportStudents()"
+        >
+            📥 Export Students
+        </button>
+
+
+        <!-- PRINT -->
+
+        <button
+            type="button"
+            onclick="printStudents()"
+        >
+            🖨️ Print Students
+        </button>
+
+
+        <!-- PDF -->
+
+        <button
+            type="button"
+            onclick="downloadStudentReport()"
+            class="download-btn"
+        >
+            📄 Download Student Report
+        </button>
+
+
+    </div>
+
+
+    <!-- ==================================================
+         FILTERS
+    ================================================== -->
+
+    <div class="filter-container">
+
+
+        <!-- COURSE FILTER -->
+
+        <div class="filter-group">
+
+            <label for="courseFilter">
+                Filter by Course:
+            </label>
+
+            <select
+                id="courseFilter"
+                onchange="filterByCourse()"
+            >
+
+                <option value="ALL">
+                    All Courses
+                </option>
+
+                <option value="B.TECH(CSE)">
+                    B.TECH(CSE)
+                </option>
+
+                <option value="B.TECH(ECE)">
+                    B.TECH(ECE)
+                </option>
+
+                <option value="B.TECH(ME)">
+                    B.TECH(ME)
+                </option>
+
+                <option value="B.TECH(CIVIL)">
+                    B.TECH(CIVIL)
+                </option>
+
+                <option value="B.TECH(EEE)">
+                    B.TECH(EEE)
+                </option>
+
+                <option value="MCA">
+                    MCA
+                </option>
+
+                <option value="BCA">
+                    BCA
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- RESULT FILTER -->
+
+        <div class="filter-group">
+
+            <label for="resultFilter">
+                Filter by Result:
+            </label>
+
+            <select
+                id="resultFilter"
+                onchange="filterByResult()"
+            >
+
+                <option value="ALL">
+                    All Results
+                </option>
+
+                <option value="PASS">
+                    PASS
+                </option>
+
+                <option value="FAIL">
+                    FAIL
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- SORT -->
+
+        <div class="filter-group">
+
+            <label for="sortStudents">
+                Sort Students:
+            </label>
+
+            <select
+                id="sortStudents"
+                onchange="sortStudents()"
+            >
+
+                <option value="DEFAULT">
+                    Default Order
+                </option>
+
+                <option value="nameAsc">
+                    Name A-Z
+                </option>
+
+                <option value="nameDesc">
+                    Name Z-A
+                </option>
+
+                <option value="marksHigh">
+                    Marks High to Low
+                </option>
+
+                <option value="marksLow">
+                    Marks Low to High
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- RESET -->
+
+        <button
+            type="button"
+            onclick="resetStudentFilters()"
+            class="reset-button"
+        >
+            🔄 Reset Filters
+        </button>
+
+    </div>
+
+
+    <!-- ==================================================
+         STUDENT TABLE
+    ================================================== -->
+
+    <div class="table-container">
+
+        <table id="studentTable">
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Name
+                    </th>
+
+                    <th>
+                        Roll Number
+                    </th>
+
+                    <th>
+                        Course
+                    </th>
+
+                    <th>
+                        Email
+                    </th>
+
+                    <th>
+                        Phone
+                    </th>
+
+                    <th>
+                        Marks
+                    </th>
+
+                    <th>
+                        Percentage
+                    </th>
+
+                    <th>
+                        Grade
+                    </th>
+
+                    <th>
+                        Result
+                    </th>
+
+                    <th>
+                        Action
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="studentList">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- ==================================================
+     FOOTER
+================================================== -->
+
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <h3>
+            VGU Smart Student Management System
+        </h3>
+
+        <p>
+            Manage Student Records Easily
+        </p>
+
+        <p>
+            © 2026 VGU Smart Student Management System |
+            All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+
+</div>
+
+
+<!-- ==================================================
+     JAVASCRIPT
+================================================== -->
+
+<script src="script.js"></script>
+
+
+<!-- ==================================================
+     NAVIGATION
+================================================== -->
+
+<script>
+
+function goToSection(sectionId) {
+
+    const section =
+        document.getElementById(sectionId);
+
+    if (!section) {
+        return;
+    }
+
+    section.scrollIntoView({
+
+        behavior: "smooth",
+
+        block: "start"
+
+    });
+
+}
+
+</script>
+
+
+</body>
+
+</html>
+```
+

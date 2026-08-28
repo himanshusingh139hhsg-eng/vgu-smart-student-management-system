@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Report</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        .report-container {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .header p {
+            margin: 8px 0 0;
+            color: #555;
+        }
+
+        .report-title {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .report-title h2 {
+            margin: 0;
+        }
+
+        .date {
+            text-align: right;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .student-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .info-box {
+            border: 1px solid #ddd;
+            padding: 14px;
+            border-radius: 6px;
+        }
+
+        .info-box strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .result-section {
+            text-align: center;
+            margin-top: 25px;
+            padding: 25px;
+            border: 2px solid #333;
+            border-radius: 10px;
+        }
+
+        .result-section h2 {
+            margin-top: 0;
+        }
+
+        .marks-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .marks-table th,
+        .marks-table td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .marks-table th {
+            background: #eee;
+        }
+
+        .pass {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .fail {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 12px 22px;
+            margin: 5px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .print-btn {
+            background: #2563eb;
+            color: white;
+        }
+
+        .back-btn {
+            background: #555;
+            color: white;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #ccc;
+            color: #666;
+        }
+
+        @media print {
+
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .report-container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+
+            .buttons {
+                display: none;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 10px;
+            }
+
+            .report-container {
+                padding: 20px;
+            }
+
+            .student-info {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+<div class="report-container">
+
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <h1>
+            Student Management System
+        </h1>
+
+        <p>
+            Manage Student Records Easily
+        </p>
+
+    </div>
+
+
+    <!-- REPORT TITLE -->
+
+    <div class="report-title">
+
+        <h2>
+            STUDENT REPORT CARD
+        </h2>
+
+    </div>
+
+
+    <!-- DATE -->
+
+    <div class="date">
+
+        <strong>
+            Report Date:
+        </strong>
+
+        <span id="reportDate">
+            -
+        </span>
+
+    </div>
+
+
+    <!-- STUDENT INFORMATION -->
+
+    <div class="student-info">
+
+
+        <div class="info-box">
+
+            <strong>
+                Student Name
+            </strong>
+
+            <span id="studentName">
+                -
+            </span>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <strong>
+                Roll Number
+            </strong>
+
+            <span id="studentRoll">
+                -
+            </span>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <strong>
+                Course
+            </strong>
+
+            <span id="studentCourse">
+                -
+            </span>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <strong>
+                Email
+            </strong>
+
+            <span id="studentEmail">
+                -
+            </span>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <strong>
+                Phone
+            </strong>
+
+            <span id="studentPhone">
+                -
+            </span>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- MARKS TABLE -->
+
+    <table class="marks-table">
+
+        <thead>
+
+            <tr>
+
+                <th>
+                    Marks
+                </th>
+
+                <th>
+                    Percentage
+                </th>
+
+                <th>
+                    Grade
+                </th>
+
+                <th>
+                    Result
+                </th>
+
+            </tr>
+
+        </thead>
+
+
+        <tbody>
+
+            <tr>
+
+                <td id="studentMarks">
+                    -
+                </td>
+
+                <td id="studentPercentage">
+                    -
+                </td>
+
+                <td id="studentGrade">
+                    -
+                </td>
+
+                <td id="studentResult">
+                    -
+                </td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+
+    <!-- RESULT -->
+
+    <div class="result-section">
+
+        <h2>
+            Final Result
+        </h2>
+
+        <div id="finalResult">
+            -
+        </div>
+
+    </div>
+
+
+    <!-- BUTTONS -->
+
+    <div class="buttons">
+
+        <button
+            class="print-btn"
+            onclick="window.print()"
+        >
+            🖨️ Print Report
+        </button>
+
+
+        <button
+            class="back-btn"
+            onclick="window.close()"
+        >
+            ← Close Report
+        </button>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <div class="footer">
+
+        <p>
+            © 2026 Student Management System
+        </p>
+
+        <p>
+            This is a computer generated student report.
+        </p>
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+    // ==========================================
+    // GET SELECTED STUDENT
+    // ==========================================
+
+    const selectedIndex =
+        localStorage.getItem("selectedStudent");
+
+
+    const students =
+        JSON.parse(
+            localStorage.getItem("students")
+        ) || [];
+
+
+    // ==========================================
+    // CHECK STUDENT
+    // ==========================================
+
+    if (
+        selectedIndex === null ||
+        !students[selectedIndex]
+    ) {
+
+        document.body.innerHTML = `
+
+            <h2 style="
+                text-align:center;
+                margin-top:100px;
+                font-family:Arial;
+            ">
+
+                Student Report Not Found
+
+            </h2>
+
+        `;
+
+    }
+
+    else {
+
+        const student =
+            students[selectedIndex];
+
+
+        // ==========================================
+        // STUDENT INFORMATION
+        // ==========================================
+
+        document.getElementById(
+            "studentName"
+        ).innerText =
+            student.name || "-";
+
+
+        document.getElementById(
+            "studentRoll"
+        ).innerText =
+            student.roll || "-";
+
+
+        document.getElementById(
+            "studentCourse"
+        ).innerText =
+            student.course || "-";
+
+
+        document.getElementById(
+            "studentEmail"
+        ).innerText =
+            student.email || "-";
+
+
+        document.getElementById(
+            "studentPhone"
+        ).innerText =
+            student.phone || "-";
+
+
+        // ==========================================
+        // MARKS INFORMATION
+        // ==========================================
+
+        document.getElementById(
+            "studentMarks"
+        ).innerText =
+            student.marks ?? "-";
+
+
+        document.getElementById(
+            "studentPercentage"
+        ).innerText =
+            student.percentage || "-";
+
+
+        document.getElementById(
+            "studentGrade"
+        ).innerText =
+            student.grade || "-";
+
+
+        document.getElementById(
+            "studentResult"
+        ).innerText =
+            student.result || "-";
+
+
+        // ==========================================
+        // FINAL RESULT
+        // ==========================================
+
+        const finalResult =
+            document.getElementById(
+                "finalResult"
+            );
+
+
+        if (student.result === "PASS") {
+
+            finalResult.innerText =
+                "✅ PASS";
+
+            finalResult.className =
+                "pass";
+
+        }
+
+        else {
+
+            finalResult.innerText =
+                "❌ FAIL";
+
+            finalResult.className =
+                "fail";
+
+        }
+
+
+        // ==========================================
+        // REPORT DATE
+        // ==========================================
+
+        const today =
+            new Date().toLocaleDateString();
+
+
+        document.getElementById(
+            "reportDate"
+        ).innerText =
+            today;
+
+    }
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,4321 @@
+/* ==================================================
+   STUDENT MANAGEMENT SYSTEM - COMPLETE CSS
+================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+
+/* ==================================================
+   LOGIN PAGE
+================================================== */
+
+#loginPage {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    padding: 20px;
+}
+
+.login-box {
+    width: 380px;
+    max-width: 100%;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    color: #1e40af;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #1d4ed8;
+}
+
+#loginMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+/* ==================================================
+   HEADER
+================================================== */
+
+header {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 17px;
+}
+
+
+/* ==================================================
+   LOGOUT
+================================================== */
+
+.logout-button {
+    display: block;
+    margin: 15px 20px 0 auto;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #dc2626;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.logout-button:hover {
+    background: #b91c1c;
+}
+
+
+/* ==================================================
+   MAIN
+================================================== */
+
+main {
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 0 50px;
+}
+
+main > h2 {
+    text-align: center;
+    margin: 25px 0;
+    color: #1e3a8a;
+}
+
+
+/* ==================================================
+   DASHBOARD STATISTICS
+================================================== */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px 10px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    border-top: 4px solid #2563eb;
+}
+
+.stat-card h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    color: #475569;
+}
+
+.stat-card p {
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+/* ==================================================
+   TOTAL STUDENTS
+================================================== */
+
+#studentCount {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+
+/* ==================================================
+   RESULT SUMMARY
+================================================== */
+
+.result-summary {
+    margin-top: 30px;
+}
+
+.result-summary h2,
+.performance-section h2,
+.chart-section h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.summary-card h3 {
+    margin: 0 0 12px;
+    color: #475569;
+}
+
+.summary-card p {
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+/* ==================================================
+   OVERALL PERFORMANCE
+================================================== */
+
+.performance-section {
+    margin-top: 35px;
+}
+
+.performance-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.performance-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.performance-card h3 {
+    margin: 0 0 12px;
+    color: #475569;
+    font-size: 16px;
+}
+
+.performance-card p {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+/* ==================================================
+   CHART SECTION
+================================================== */
+
+.chart-section {
+    background: white;
+    margin-top: 35px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    text-align: center;
+    overflow-x: auto;
+}
+
+.chart-section canvas {
+    display: block;
+    margin: auto;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ==================================================
+   STUDENT FORM
+================================================== */
+
+#studentForm {
+    width: 100%;
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+#studentForm label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+#studentForm input,
+#studentForm select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+#studentForm input:focus,
+#studentForm select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px #dbeafe;
+}
+
+#submitButton {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#submitButton:hover {
+    background: #1d4ed8;
+}
+
+
+/* ==================================================
+   SEARCH BOX
+================================================== */
+
+.searchBox {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.searchBox input {
+    padding: 12px;
+    width: 280px;
+    max-width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.searchBox select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-left: 5px;
+    font-size: 14px;
+}
+
+.searchBox button {
+    padding: 12px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.searchBox button:hover {
+    background: #1d4ed8;
+}
+
+
+/* ==================================================
+   TABLE
+================================================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+#studentTable {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+}
+
+#studentTable th {
+    background: #1e40af;
+    color: white;
+    padding: 14px 12px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+#studentTable td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+#studentTable tr:hover {
+    background: #f8fafc;
+}
+
+#studentTable button {
+    padding: 8px 11px;
+    margin: 2px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    font-size: 13px;
+}
+
+#studentTable button:hover {
+    opacity: 0.85;
+}
+
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* ==================================================
+   TABLET RESPONSIVE
+================================================== */
+
+@media (max-width: 1000px) {
+
+    .stats-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .performance-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        width: 92%;
+    }
+}
+
+
+/* ==================================================
+   MOBILE RESPONSIVE
+================================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+        line-height: 1.3;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .logout-button {
+        margin: 12px 10px 0 auto;
+        padding: 10px 15px;
+    }
+
+    main {
+        width: 94%;
+        padding-top: 15px;
+    }
+
+    main > h2 {
+        font-size: 21px;
+    }
+
+
+    /* STAT CARDS */
+
+    .stats-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 17px 8px;
+    }
+
+    .stat-card h3 {
+        font-size: 14px;
+    }
+
+    .stat-card p {
+        font-size: 25px;
+    }
+
+
+    /* RESULT SUMMARY */
+
+    .summary-container {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .summary-card {
+        padding: 20px;
+    }
+
+
+    /* PERFORMANCE */
+
+    .performance-container {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .performance-card {
+        padding: 20px;
+    }
+
+
+    /* CHART */
+
+    .chart-section {
+        padding: 15px 8px;
+        margin-top: 25px;
+    }
+
+    .chart-section h2 {
+        font-size: 19px;
+    }
+
+    .chart-section canvas {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+
+    /* FORM */
+
+    #studentForm {
+        padding: 20px 16px;
+        margin: 30px auto;
+    }
+
+    #studentForm label {
+        font-size: 14px;
+    }
+
+    #studentForm input,
+    #studentForm select {
+        padding: 13px;
+        font-size: 16px;
+    }
+
+    #submitButton {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+
+    /* SEARCH */
+
+    .searchBox {
+        padding: 15px;
+    }
+
+    .searchBox input,
+    .searchBox select {
+        width: 100%;
+        margin: 5px 0;
+        padding: 13px;
+        font-size: 15px;
+    }
+
+    .searchBox button {
+        width: 100%;
+        margin: 5px 0;
+        padding: 13px;
+    }
+
+
+    /* TABLE */
+
+    .table-container {
+        border-radius: 8px;
+    }
+
+    #studentTable {
+        min-width: 1050px;
+    }
+
+    #studentTable th,
+    #studentTable td {
+        padding: 11px 10px;
+        font-size: 13px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 16px 10px;
+        font-size: 13px;
+    }
+
+}
+
+
+/* ==================================================
+   VERY SMALL MOBILE
+================================================== */
+
+@media (max-width: 380px) {
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card p {
+        font-size: 27px;
+    }
+
+    #studentForm {
+        padding: 16px 12px;
+    }
+
+}
+
+
+/* ==================================================
+   PRINT
+================================================== */
+
+@media print {
+
+    #loginPage,
+    .logout-button,
+    .searchBox,
+    #studentForm,
+    footer {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    main {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .chart-section,
+    .summary-card,
+    .performance-card,
+    .stat-card {
+        box-shadow: none;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL DASHBOARD DESIGN
+================================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ==================================================
+   HEADER
+================================================== */
+
+header {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 8px 0 15px;
+    font-size: 16px;
+}
+
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.navbar button {
+    background: white;
+    color: #1e3a8a;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.navbar button:hover {
+    background: #dbeafe;
+}
+
+
+/* ==================================================
+   LOGOUT
+================================================== */
+
+.logout-button {
+    display: block;
+    margin: 15px 20px 0 auto;
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    background: #b91c1c;
+}
+
+
+/* ==================================================
+   MAIN
+================================================== */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+}
+
+main > h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+
+/* ==================================================
+   STATISTICS CARDS
+================================================== */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px 10px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.stat-card h3 {
+    margin: 0 0 10px;
+    font-size: 15px;
+}
+
+.stat-card p {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+/* ==================================================
+   TOTAL STUDENT
+================================================== */
+
+#studentCount {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* ==================================================
+   SUMMARY
+================================================== */
+
+.result-summary,
+.performance-section,
+.chart-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.result-summary h2,
+.performance-section h2,
+.chart-section h2 {
+    text-align: center;
+    color: #1e293b;
+}
+
+
+/* ==================================================
+   SUMMARY CARDS
+================================================== */
+
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.summary-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+/* ==================================================
+   PERFORMANCE
+================================================== */
+
+.performance-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.performance-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.performance-card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+/* ==================================================
+   CHART
+================================================== */
+
+.chart-section {
+    text-align: center;
+    overflow-x: auto;
+}
+
+.chart-section canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ==================================================
+   STUDENT FORM
+================================================== */
+
+#studentForm {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+#studentForm h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#studentForm label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#studentForm input,
+#studentForm select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#studentForm button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#studentForm button:hover {
+    background: #1d4ed8;
+}
+
+
+/* ==================================================
+   SEARCH / FILTER AREA
+================================================== */
+
+.searchBox {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.searchBox input,
+.searchBox select {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.searchBox button {
+    padding: 10px 14px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.searchBox button:hover {
+    background: #1d4ed8;
+}
+
+
+/* ==================================================
+   STUDENT TABLE
+================================================== */
+
+.table-container {
+    overflow-x: auto;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+#studentTable {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+}
+
+#studentTable th {
+    background: #1e3a8a;
+    color: white;
+    padding: 12px;
+}
+
+#studentTable td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+#studentTable tr:hover {
+    background: #f1f5f9;
+}
+
+#studentTable button {
+    padding: 6px 10px;
+    margin: 2px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+footer {
+    text-align: center;
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+/* ==================================================
+   MOBILE RESPONSIVE
+================================================== */
+
+@media (max-width: 900px) {
+
+    .stats-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .performance-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .summary-container {
+        grid-template-columns: 1fr;
+    }
+
+    .performance-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar button {
+        width: 100%;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL LOGIN PAGE
+================================================== */
+
+#loginPage {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eef2ff;
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    color: #1e3a8a;
+    font-size: 28px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+.login-box input:focus {
+    border-color: #2563eb;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #1d4ed8;
+}
+
+#loginMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+/* ==================================================
+   RESULT BADGES
+================================================== */
+
+.pass-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #166534;
+    font-weight: bold;
+}
+
+.fail-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: bold;
+}
+
+
+/* ==================================================
+   TABLE ACTION BUTTONS
+================================================== */
+
+#studentTable td button {
+    color: white;
+    font-weight: bold;
+}
+
+
+/* VIEW REPORT */
+
+#studentTable td button:nth-child(1) {
+    background: #2563eb;
+}
+
+
+/* EDIT */
+
+#studentTable td button:nth-child(2) {
+    background: #f59e0b;
+}
+
+
+/* DELETE */
+
+#studentTable td button:nth-child(3) {
+    background: #dc2626;
+}
+
+
+/* HOVER EFFECT */
+
+#studentTable td button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+/* ==================================================
+   MOBILE RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 768px) {
+
+    /* Main container */
+    #dashboard {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    main {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    /* Header */
+    header h1 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    header p {
+        text-align: center;
+        font-size: 14px;
+    }
+
+    /* Navigation */
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .navbar button {
+        width: 100%;
+    }
+
+    /* Logout */
+    .logout-button {
+        width: 90%;
+        margin: 10px auto;
+        display: block;
+    }
+
+    /* Statistics cards */
+    .stats-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        width: auto;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .stat-card h3 {
+        font-size: 15px;
+    }
+
+    .stat-card p {
+        font-size: 24px;
+    }
+
+    /* Result summary */
+    .summary-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .summary-card {
+        width: auto;
+        box-sizing: border-box;
+    }
+
+    /* Overall performance */
+    .performance-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .performance-card {
+        width: auto;
+        box-sizing: border-box;
+    }
+
+    .performance-card h3 {
+        font-size: 14px;
+    }
+
+    .performance-card p {
+        font-size: 20px;
+    }
+
+    /* Charts */
+    .chart-section {
+        width: 100%;
+        overflow-x: auto;
+        box-sizing: border-box;
+    }
+
+    .chart-section canvas {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Student Form */
+    #studentForm {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #studentForm input,
+    #studentForm select,
+    #studentForm button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Search and filters */
+    .searchBox {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .searchBox input,
+    .searchBox select,
+    .searchBox button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .searchBox label {
+        margin-top: 5px;
+    }
+
+    /* Student table */
+    .table-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    #studentTable {
+        min-width: 950px;
+    }
+
+    #studentTable th,
+    #studentTable td {
+        white-space: nowrap;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 15px;
+        font-size: 13px;
+    }
+
+}
+
+
+/* ==================================================
+   SMALL MOBILE SCREEN
+================================================== */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .performance-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card p {
+        font-size: 22px;
+    }
+
+    .performance-card p {
+        font-size: 18px;
+    }
+
+}
+/* ==================================================
+   STEP 2 - PROFESSIONAL DASHBOARD UI
+================================================== */
+
+/* Main Dashboard */
+#dashboard {
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 25px 15px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+header p {
+    margin-top: 0;
+    opacity: 0.8;
+}
+
+
+/* ==================================================
+   NAVIGATION
+================================================== */
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.navbar button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.navbar button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ==================================================
+   LOGOUT BUTTON
+================================================== */
+
+.logout-button {
+    display: block;
+    margin: 10px auto 25px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* ==================================================
+   SECTION HEADINGS
+================================================== */
+
+main > h2,
+.result-summary h2,
+.performance-section h2,
+.chart-section h2,
+#studentForm h2,
+#studentListHeading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* ==================================================
+   STATISTICS CARDS
+================================================== */
+
+.stats-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(150px, 1fr));
+
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    padding: 22px 15px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-card h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.stat-card p {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+/* ==================================================
+   TOTAL STUDENTS
+================================================== */
+
+#studentCount {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   RESULT SUMMARY
+================================================== */
+
+.summary-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+
+    gap: 18px;
+}
+
+.summary-card {
+    padding: 22px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    transition: 0.25s;
+}
+
+.summary-card:hover {
+    transform: translateY(-4px);
+}
+
+.summary-card h3 {
+    font-size: 16px;
+}
+
+.summary-card p {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 10px 0 0;
+}
+
+
+/* ==================================================
+   OVERALL PERFORMANCE
+================================================== */
+
+.performance-section {
+    margin-top: 35px;
+}
+
+.performance-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+
+    gap: 18px;
+}
+
+.performance-card {
+    padding: 22px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    transition: 0.25s;
+}
+
+.performance-card:hover {
+    transform: translateY(-4px);
+}
+
+.performance-card h3 {
+    font-size: 15px;
+}
+
+.performance-card p {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 10px 0 0;
+}
+
+
+/* ==================================================
+   CHART SECTION
+================================================== */
+
+.chart-section {
+    margin: 35px auto;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+    overflow-x: auto;
+}
+
+.chart-section canvas {
+    display: block;
+    margin: auto;
+}
+
+
+/* ==================================================
+   STUDENT FORM
+================================================== */
+
+#studentForm {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+#studentForm label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+#studentForm input,
+#studentForm select {
+    width: 100%;
+    padding: 11px;
+    box-sizing: border-box;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+}
+
+#studentForm button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* ==================================================
+   STUDENT LIST
+================================================== */
+
+#studentListHeading {
+    margin-top: 45px;
+}
+
+.searchBox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.searchBox input,
+.searchBox select {
+    padding: 10px;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+}
+
+.searchBox button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   STUDENT TABLE
+================================================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+#studentTable {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+}
+
+#studentTable th,
+#studentTable td {
+    padding: 12px 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+#studentTable th {
+    font-weight: 700;
+}
+
+#studentTable tbody tr:hover {
+    background: rgba(0, 0, 0, 0.04);
+}
+
+#studentTable button {
+    padding: 7px 10px;
+    margin: 2px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+}
+
+
+/* ==================================================
+   RESPONSIVE - TABLET
+================================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar button {
+        width: 100%;
+    }
+
+    .searchBox {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .searchBox input,
+    .searchBox select,
+    .searchBox button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #studentForm {
+        padding: 18px;
+    }
+
+}
+
+
+/* ==================================================
+   RESPONSIVE - MOBILE
+================================================== */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .stats-container,
+    .summary-container,
+    .performance-container {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-section {
+        padding: 10px;
+    }
+
+    #studentForm {
+        padding: 15px;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL BUTTON DESIGN
+================================================== */
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    margin: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Hover Effect */
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Click Effect */
+
+button:active {
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   SEARCH / SHOW ALL / FILTER BUTTONS
+================================================== */
+
+.searchBox button {
+    background: #2563eb;
+    color: white;
+}
+
+.searchBox button:hover {
+    background: #1d4ed8;
+}
+
+
+/* ==================================================
+   REGISTER BUTTON
+================================================== */
+
+#submitButton {
+    background: #16a34a;
+    color: white;
+    padding: 11px 22px;
+}
+
+#submitButton:hover {
+    background: #15803d;
+}
+
+
+/* ==================================================
+   LOGOUT BUTTON
+================================================== */
+
+.logout-button {
+    background: #dc2626;
+    color: white;
+}
+
+.logout-button:hover {
+    background: #b91c1c;
+}
+
+
+/* ==================================================
+   TABLE ACTION BUTTONS
+================================================== */
+
+#studentTable button {
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+
+/* View Report */
+
+#studentTable button:first-child {
+    background: #2563eb;
+    color: white;
+}
+
+
+/* Edit */
+
+#studentTable button:nth-child(2) {
+    background: #f59e0b;
+    color: white;
+}
+
+
+/* Delete */
+
+#studentTable button:nth-child(3) {
+    background: #dc2626;
+    color: white;
+}
+
+
+/* ==================================================
+   DOWNLOAD BUTTON
+================================================== */
+
+.download-btn {
+    background: #7c3aed !important;
+    color: white;
+}
+
+.download-btn:hover {
+    background: #6d28d9 !important;
+}
+
+
+/* ==================================================
+   RESET FILTER BUTTON
+================================================== */
+
+.searchBox button:last-child {
+    background: #475569;
+    color: white;
+}
+
+.searchBox button:last-child:hover {
+    background: #334155;
+}
+/* ==================================================
+   STEP 2 - PROFESSIONAL CHART DESIGN
+================================================== */
+
+/* Chart Section */
+
+.chart-section {
+    background: #ffffff;
+    margin: 30px 0;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    overflow: hidden;
+}
+
+
+/* Chart Heading */
+
+.chart-section h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+
+/* Canvas */
+
+.chart-section canvas {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ==================================================
+   RESULT CHART
+================================================== */
+
+#resultChart {
+    width: 500px;
+    max-width: 100%;
+}
+
+
+/* ==================================================
+   COURSE WISE CHART
+================================================== */
+
+#courseChart {
+    width: 600px;
+    max-width: 100%;
+}
+
+
+/* ==================================================
+   CHART MOBILE RESPONSIVE
+================================================== */
+
+@media (max-width: 700px) {
+
+    .chart-section {
+        margin: 20px 0;
+        padding: 15px;
+    }
+
+    .chart-section h2 {
+        font-size: 21px;
+        margin-bottom: 15px;
+    }
+
+    #resultChart,
+    #courseChart {
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+
+/* ==================================================
+   VERY SMALL SCREEN
+================================================== */
+
+@media (max-width: 450px) {
+
+    .chart-section {
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .chart-section h2 {
+        font-size: 18px;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL STUDENT TABLE
+   ================================================== */
+
+.student-table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+
+/* TABLE */
+
+table {
+    width: 100%;
+    min-width: 1100px;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+
+/* TABLE HEADER */
+
+table thead th {
+    background: #1e3a8a;
+    color: #ffffff;
+    padding: 15px 12px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* TABLE CELLS */
+
+table tbody td {
+    padding: 13px 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+    color: #1f2937;
+    white-space: nowrap;
+}
+
+
+/* ROW HOVER */
+
+table tbody tr:hover {
+    background: #f3f6ff;
+    transition: 0.2s;
+}
+
+
+/* ALTERNATE ROW */
+
+table tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+table tbody tr:nth-child(even):hover {
+    background: #f3f6ff;
+}
+
+
+/* ==================================================
+   ACTION BUTTONS
+   ================================================== */
+
+table td button {
+    border: none;
+    border-radius: 7px;
+    padding: 8px 12px;
+    margin: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+/* VIEW REPORT */
+
+table td button:first-child {
+    background: #2563eb;
+    color: white;
+}
+
+table td button:first-child:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+
+/* EDIT */
+
+table td button:nth-child(2) {
+    background: #f59e0b;
+    color: white;
+}
+
+table td button:nth-child(2):hover {
+    background: #d97706;
+    transform: translateY(-1px);
+}
+
+
+/* DELETE */
+
+table td button:nth-child(3) {
+    background: #dc2626;
+    color: white;
+}
+
+table td button:nth-child(3):hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+}
+
+
+/* ==================================================
+   PASS / FAIL
+   ================================================== */
+
+table tbody td:nth-child(9) {
+    font-weight: 700;
+}
+
+
+/* PASS */
+
+table tbody td:nth-child(9) {
+    color: #15803d;
+}
+
+
+/* ==================================================
+   MOBILE TABLE
+   ================================================== */
+
+@media (max-width: 768px) {
+
+    .student-table-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        min-width: 1050px;
+    }
+
+    table thead th {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+
+    table tbody td {
+        padding: 11px 10px;
+        font-size: 13px;
+    }
+
+    table td button {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL MOBILE RESPONSIVE DESIGN
+   ================================================== */
+
+@media (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    /* Main Dashboard */
+    #dashboard {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    /* Headings */
+    h1 {
+        font-size: 28px;
+        text-align: center;
+        line-height: 1.3;
+    }
+
+    h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    /* Navigation Buttons */
+    nav button,
+    .nav-button {
+        width: 92%;
+        margin: 8px auto;
+        display: block;
+        min-height: 52px;
+        font-size: 17px;
+        border-radius: 10px;
+    }
+
+    /* Dashboard Cards */
+    .stats-container,
+    .dashboard-cards,
+    .cards-container {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .stat-card,
+    .dashboard-card,
+    .card {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    /* Forms */
+    form {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+        min-height: 45px;
+    }
+
+    form button {
+        width: 100%;
+        min-height: 48px;
+        margin-top: 10px;
+    }
+
+    /* Sections */
+    section {
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 25px;
+    }
+
+    /* Tables */
+    .table-container {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        min-width: 950px;
+    }
+
+    /* Charts */
+    .chart-section {
+        width: 100%;
+        box-sizing: border-box;
+        overflow-x: auto;
+        padding: 15px;
+    }
+
+    canvas {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Search and Filter Area */
+    .search-container,
+    .filter-container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .search-container input,
+    .search-container button,
+    .filter-container select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Action Buttons */
+    .action-buttons,
+    td button {
+        margin: 4px;
+    }
+
+    /* Logout */
+    #logoutButton {
+        width: 92%;
+        margin: 15px auto;
+        display: block;
+        min-height: 48px;
+    }
+
+}
+
+
+/* ==================================================
+   SMALL MOBILE DEVICES
+   ================================================== */
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+
+    .stat-card,
+    .dashboard-card,
+    .card {
+        padding: 18px;
+    }
+
+}
+/* ==================================================
+   STEP 4 - PROFESSIONAL SECTION DESIGN
+   ================================================== */
+
+/* All Main Sections */
+section,
+.dashboard-section,
+.chart-section,
+.student-section,
+.form-section,
+.result-section {
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 16px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+/* Section Headings */
+section h2,
+.dashboard-section h2,
+.chart-section h2,
+.student-section h2,
+.form-section h2,
+.result-section h2 {
+    margin-top: 0;
+    margin-bottom: 22px;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* Better spacing between elements */
+section > * {
+    margin-bottom: 15px;
+}
+
+/* Remove extra space from last element */
+section > *:last-child {
+    margin-bottom: 0;
+}
+
+/* Dashboard Cards */
+.stat-card,
+.dashboard-card,
+.card {
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+}
+
+/* Chart Sections */
+.chart-section {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding: 30px 20px;
+    overflow: hidden;
+}
+
+/* Chart Heading */
+.chart-section h2 {
+    margin-bottom: 25px;
+}
+
+/* Student Registration/Form */
+.form-section {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Student List */
+.student-section {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Result Summary */
+.result-section {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Buttons spacing */
+button {
+    margin: 5px;
+}
+
+/* Inputs spacing */
+input,
+select,
+textarea {
+    margin-bottom: 12px;
+}
+
+/* Tables */
+.table-container {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Mobile Section Design */
+@media (max-width: 768px) {
+
+    section,
+    .dashboard-section,
+    .chart-section,
+    .student-section,
+    .form-section,
+    .result-section {
+        width: 94%;
+        margin: 20px auto;
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    section h2,
+    .dashboard-section h2,
+    .chart-section h2,
+    .student-section h2,
+    .form-section h2,
+    .result-section h2 {
+        font-size: 22px;
+        margin-bottom: 18px;
+    }
+
+    .chart-section {
+        overflow-x: auto;
+    }
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+}
+
+/* Very Small Screens */
+@media (max-width: 480px) {
+
+    section,
+    .dashboard-section,
+    .chart-section,
+    .student-section,
+    .form-section,
+    .result-section {
+        width: 96%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    section h2,
+    .dashboard-section h2,
+    .chart-section h2,
+    .student-section h2,
+    .form-section h2,
+    .result-section h2 {
+        font-size: 20px;
+    }
+
+}
+/* ==================================================
+   FINAL POLISH - PROFESSIONAL LOGIN PAGE
+   ================================================== */
+
+#loginPage {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Login Box */
+#loginPage .login-container,
+#loginPage .login-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 30px;
+    border-radius: 18px;
+    box-sizing: border-box;
+    background: #ffffff;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Login Heading */
+#loginPage h1,
+#loginPage h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* Login Subtitle */
+#loginPage p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Login Labels */
+#loginPage label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+/* Login Inputs */
+#loginPage input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+    box-sizing: border-box;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Input Focus */
+#loginPage input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Login Button */
+#loginPage button {
+    width: 100%;
+    min-height: 50px;
+    margin: 5px 0 0;
+    border: none;
+    border-radius: 9px;
+    background: #2563eb;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Login Button Hover */
+#loginPage button:hover {
+    transform: translateY(-1px);
+    opacity: 0.92;
+}
+
+/* Login Error Message */
+#loginMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+
+/* ==================================================
+   MOBILE LOGIN
+   ================================================== */
+
+@media (max-width: 480px) {
+
+    #loginPage {
+        padding: 15px;
+    }
+
+    #loginPage .login-container,
+    #loginPage .login-box {
+        padding: 28px 20px;
+        border-radius: 15px;
+    }
+
+    #loginPage h1,
+    #loginPage h2 {
+        font-size: 24px;
+    }
+
+    #loginPage input {
+        font-size: 16px;
+    }
+
+    #loginPage button {
+        min-height: 48px;
+    }
+
+}
+/* ==================================================
+   STUDENT TABLE ACTION BUTTONS
+================================================== */
+
+#studentTable td:last-child {
+    white-space: nowrap;
+    text-align: center;
+}
+
+
+/* VIEW REPORT BUTTON */
+
+#studentTable td:last-child button:first-child {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* EDIT BUTTON */
+
+#studentTable td:last-child button:nth-child(2) {
+    background: #f59e0b;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* DELETE BUTTON */
+
+#studentTable td:last-child button:nth-child(3) {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* VIEW REPORT HOVER */
+
+#studentTable td:last-child button:first-child:hover {
+    background: #1d4ed8;
+}
+
+
+/* EDIT HOVER */
+
+#studentTable td:last-child button:nth-child(2):hover {
+    background: #d97706;
+}
+
+
+/* DELETE HOVER */
+
+#studentTable td:last-child button:nth-child(3):hover {
+    background: #b91c1c;
+}
+
+
+/* BUTTON CLICK EFFECT */
+
+#studentTable td:last-child button:active {
+    transform: scale(0.96);
+}
+
+
+/* ==================================================
+   MOBILE ACTION BUTTONS
+================================================== */
+
+@media (max-width: 600px) {
+
+    #studentTable td:last-child {
+        white-space: normal;
+        min-width: 180px;
+    }
+
+    #studentTable td:last-child button {
+        display: inline-block;
+        margin: 3px;
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+
+}
+/* ==================================================
+   HELP & GUIDE SECTION
+================================================== */
+
+.help-section {
+    margin: 40px 20px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.help-section .section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.help-section .section-heading h2 {
+    margin-bottom: 8px;
+}
+
+.help-section .section-heading p {
+    margin: 0;
+}
+
+
+/* HELP CARDS */
+
+.help-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.help-card {
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+.help-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.help-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+
+.help-card h3 {
+    margin-bottom: 10px;
+}
+
+
+.help-card p {
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* ==================================================
+   RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 900px) {
+
+    .help-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .help-section {
+        margin: 25px 10px;
+        padding: 20px 10px;
+    }
+
+    .help-container {
+        grid-template-columns: 1fr;
+    }
+
+    .help-card {
+        padding: 20px;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL FILTER SECTION
+================================================== */
+
+.filter-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 18px;
+    margin: 25px 0;
+    padding: 22px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e5e7eb;
+}
+
+
+/* FILTER GROUP */
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 200px;
+    flex: 1;
+}
+
+
+/* LABEL */
+
+.filter-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+
+/* SELECT BOX */
+
+.filter-group select {
+    width: 100%;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+    background: #f9fafb;
+    color: #1f2937;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+}
+
+
+/* SELECT HOVER */
+
+.filter-group select:hover {
+    border-color: #2563eb;
+    background: #ffffff;
+}
+
+
+/* SELECT FOCUS */
+
+.filter-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    background: #ffffff;
+}
+
+
+/* RESET BUTTON */
+
+.reset-button {
+    height: 44px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 9px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* RESET HOVER */
+
+.reset-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.25);
+}
+
+
+/* MOBILE DESIGN */
+
+@media (max-width: 768px) {
+
+    .filter-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .filter-group {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .reset-button {
+        width: 100%;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL CHART DESIGN
+================================================== */
+
+/* CHARTS MAIN WRAPPER */
+
+.charts-wrapper {
+    width: 100%;
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+
+/* EACH CHART CARD */
+
+.chart-section {
+    position: relative;
+    width: 100%;
+    margin-bottom: 30px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* TOP BORDER */
+
+.chart-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: #2563eb;
+}
+
+
+/* CHART HEADING */
+
+.chart-section .section-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+.chart-section .section-heading h2 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #172554;
+}
+
+
+.chart-section .section-heading p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #64748b;
+}
+
+
+/* SMALL LINE UNDER HEADING */
+
+.chart-section .section-heading h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin: 12px auto 0;
+    border-radius: 10px;
+    background: #2563eb;
+}
+
+
+/* CANVAS AREA */
+
+.chart-container {
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    box-sizing: border-box;
+    background: #f8fafc;
+    border: 1px solid #eef2f7;
+    border-radius: 14px;
+}
+
+
+/* CANVAS */
+
+.chart-container canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ==================================================
+   CHART HOVER EFFECT
+================================================== */
+
+.chart-section {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+.chart-section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+
+/* ==================================================
+   RESULT CHART SPECIAL DESIGN
+================================================== */
+
+#resultChart {
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   COURSE CHART SPECIAL DESIGN
+================================================== */
+
+#courseChart {
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 900px) {
+
+    .charts-wrapper {
+        padding: 0 12px;
+    }
+
+    .chart-section {
+        padding: 22px 15px;
+    }
+
+    .chart-section .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .chart-container {
+        min-height: 300px;
+        overflow-x: auto;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .charts-wrapper {
+        margin: 20px auto;
+        padding: 0 8px;
+    }
+
+    .chart-section {
+        padding: 20px 10px;
+        border-radius: 14px;
+    }
+
+    .chart-section .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .chart-section .section-heading p {
+        font-size: 14px;
+    }
+
+    .chart-container {
+        min-height: 260px;
+        padding: 8px;
+        overflow-x: auto;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL DASHBOARD STATISTICS CARDS
+================================================== */
+
+.dashboard-section {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+/* STATISTICS GRID */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+}
+
+
+/* STAT CARD */
+
+.stat-card {
+    position: relative;
+    padding: 25px 18px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+
+/* TOP LINE */
+
+.stat-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #2563eb;
+}
+
+
+/* HOVER */
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+}
+
+
+/* ICON */
+
+.stat-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: #eff6ff;
+    font-size: 28px;
+}
+
+
+/* TITLE */
+
+.stat-card h3 {
+    margin: 8px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #475569;
+}
+
+
+/* NUMBER */
+
+.stat-card p {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    color: #172554;
+}
+
+
+/* ==================================================
+   TOTAL STUDENT BAR
+================================================== */
+
+.student-count {
+    margin-top: 22px;
+    padding: 18px 25px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1d4ed8;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.08);
+}
+
+
+/* ==================================================
+   DASHBOARD TITLE
+================================================== */
+
+.dashboard-title {
+    max-width: 1400px;
+    margin: 30px auto 15px;
+    padding: 0 20px;
+}
+
+
+.dashboard-title h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+
+.dashboard-title p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 1200px) {
+
+    .stats-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .dashboard-section {
+        padding: 0 12px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 20px 12px;
+    }
+
+    .stat-card p {
+        font-size: 27px;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .student-count {
+        font-size: 16px;
+    }
+
+}
+/* ==================================================
+   PROFESSIONAL RESULT SUMMARY
+================================================== */
+
+.result-summary,
+.performance-section {
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+
+/* SUMMARY / PERFORMANCE GRID */
+
+.summary-container,
+.performance-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* PERFORMANCE HAS 4 CARDS */
+
+.performance-container {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+
+/* COMMON CARD */
+
+.summary-card,
+.performance-card {
+    position: relative;
+    padding: 28px 20px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+
+/* TOP BORDER */
+
+.summary-card::before,
+.performance-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #2563eb;
+}
+
+
+/* HOVER */
+
+.summary-card:hover,
+.performance-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.13);
+}
+
+
+/* ICON */
+
+.summary-icon,
+.performance-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #eff6ff;
+    font-size: 29px;
+}
+
+
+/* TITLE */
+
+.summary-card h3,
+.performance-card h3 {
+    margin: 8px 0 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #475569;
+}
+
+
+/* NUMBER / VALUE */
+
+.summary-card p,
+.performance-card p {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #172554;
+}
+
+
+/* TOP STUDENT NAME */
+
+#topStudent {
+    font-size: 21px;
+}
+
+
+/* PASS PERCENTAGE */
+
+#passPercentage {
+    font-size: 30px;
+}
+
+
+/* ==================================================
+   SECTION HEADINGS
+================================================== */
+
+.result-summary .section-heading,
+.performance-section .section-heading {
+    margin-bottom: 22px;
+}
+
+
+.result-summary .section-heading h2,
+.performance-section .section-heading h2 {
+    color: #172554;
+    font-size: 28px;
+    margin-bottom: 7px;
+}
+
+
+.result-summary .section-heading p,
+.performance-section .section-heading p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+
+/* ==================================================
+   RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 1100px) {
+
+    .performance-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    .result-summary,
+    .performance-section {
+        padding: 0 12px;
+    }
+
+    .summary-container {
+        grid-template-columns: 1fr;
+    }
+
+    .performance-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .performance-container {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-card,
+    .performance-card {
+        padding: 23px 15px;
+    }
+
+}
+/* =========================================================
+   PROFESSIONAL CHART DASHBOARD
+========================================================= */
+
+.charts-wrapper {
+    width: 100%;
+    max-width: 1450px;
+    margin: 40px auto;
+    padding: 0 22px;
+    box-sizing: border-box;
+}
+
+
+/* CHART CARD */
+
+.chart-section {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+}
+
+
+/* TOP BLUE LINE */
+
+.chart-section::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 5px;
+    background: #2563eb;
+}
+
+
+/* HEADING */
+
+.chart-section .section-heading {
+    text-align: left;
+    margin-bottom: 25px;
+    padding-left: 8px;
+}
+
+
+.chart-section .section-heading h2 {
+    color: #172554;
+    font-size: 29px;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+.chart-section .section-heading p {
+    color: #64748b;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+
+/* HEADING LINE */
+
+.chart-section .section-heading h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background: #2563eb;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+
+/* CHART BACKGROUND */
+
+.chart-container {
+    width: 100%;
+    min-height: 390px;
+    background: #f8fafc;
+    border: 1px solid #e8edf5;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+
+/* CANVAS */
+
+.chart-container canvas {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+
+/* HOVER */
+
+.chart-section {
+    transition: 0.3s ease;
+}
+
+.chart-section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .charts-wrapper {
+        padding: 0 10px;
+        margin: 25px auto;
+    }
+
+    .chart-section {
+        padding: 20px 12px;
+        border-radius: 15px;
+    }
+
+    .chart-section .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .chart-container {
+        min-height: 320px;
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+}
+/* =========================================================
+   VGU SMART STUDENT MANAGEMENT SYSTEM
+   PROFESSIONAL UI DESIGN
+========================================================= */
+
+/* ---------- GLOBAL ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+h1, h2, h3 {
+    color: #172554;
+}
+
+button,
+select,
+input {
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+    background: #172554;
+    color: white;
+    padding: 22px 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 7px 0 0;
+    color: #dbeafe;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+nav {
+    background: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 25px;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+nav button,
+nav a {
+    border: none;
+    background: transparent;
+    color: #334155;
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+nav button:hover,
+nav a:hover {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+main,
+.dashboard,
+.container {
+    width: 100%;
+    max-width: 1450px;
+    margin: auto;
+}
+
+
+/* =========================================================
+   SECTION CARD
+========================================================= */
+
+section {
+    background: white;
+    border-radius: 18px;
+    margin: 30px 20px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(15,23,42,0.07);
+    border: 1px solid #e5e7eb;
+}
+
+
+/* =========================================================
+   DASHBOARD STATISTICS
+========================================================= */
+
+.stats-container,
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+    margin: 25px 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 24px 15px;
+    text-align: center;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 6px 18px rgba(15,23,42,0.07);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(15,23,42,0.12);
+}
+
+.stat-card h3 {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2563eb;
+    margin: 8px 0 0;
+}
+
+
+/* =========================================================
+   RESULT SUMMARY
+========================================================= */
+
+.summary-container,
+.result-summary-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 6px 18px rgba(15,23,42,0.07);
+    transition: 0.3s;
+}
+
+.summary-card:hover {
+    transform: translateY(-4px);
+}
+
+.summary-card h3 {
+    color: #475569;
+    font-size: 16px;
+}
+
+.summary-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+
+/* =========================================================
+   OVERALL PERFORMANCE
+========================================================= */
+
+.performance-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.performance-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 6px 18px rgba(15,23,42,0.07);
+    transition: 0.3s;
+}
+
+.performance-card:hover {
+    transform: translateY(-4px);
+}
+
+.performance-card h3 {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.performance-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #172554;
+}
+
+
+/* =========================================================
+   ADD STUDENT FORM
+========================================================= */
+
+form {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #334155;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: white;
+    outline: none;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+form button {
+    margin-top: 20px;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button[type="submit"] {
+    background: #2563eb;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background: #1d4ed8;
+}
+
+
+/* =========================================================
+   FILTER AREA
+========================================================= */
+
+.filter-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 22px;
+    margin: 20px 0;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.filter-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.filter-group select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+#searchStudent,
+.search-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+}
+
+#searchStudent:focus,
+.search-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+
+/* =========================================================
+   STUDENT TABLE
+========================================================= */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+    background: white;
+}
+
+thead {
+    background: #172554;
+    color: white;
+}
+
+th {
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+button[onclick*="viewStudent"],
+button[onclick*="viewReport"] {
+    background: #0ea5e9;
+    color: white;
+}
+
+button[onclick*="editStudent"] {
+    background: #f59e0b;
+    color: white;
+}
+
+button[onclick*="deleteStudent"] {
+    background: #ef4444;
+    color: white;
+}
+
+
+/* =========================================================
+   CHARTS
+========================================================= */
+
+.charts-wrapper {
+    max-width: 1450px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.chart-section {
+    position: relative;
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 28px rgba(15,23,42,0.08);
+    overflow: hidden;
+}
+
+.chart-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: #2563eb;
+}
+
+.chart-section h2 {
+    color: #172554;
+    font-size: 29px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.chart-section p {
+    text-align: center;
+    color: #64748b;
+}
+
+.chart-container {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    overflow-x: auto;
+}
+
+canvas {
+    max-width: 100%;
+}
+
+
+/* =========================================================
+   HELP & GUIDE
+========================================================= */
+
+.help-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.help-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 6px 18px rgba(15,23,42,0.07);
+    transition: 0.3s;
+}
+
+.help-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(15,23,42,0.12);
+}
+
+.help-card h3 {
+    color: #172554;
+}
+
+.help-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+    color: #dbeafe;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .stats-container,
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .performance-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    section {
+        margin: 20px 10px;
+        padding: 20px 12px;
+    }
+
+    .stats-container,
+    .stats-grid,
+    .summary-container,
+    .result-summary-container,
+    .performance-container,
+    .help-container,
+    .filter-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav button,
+    nav a {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .chart-section {
+        padding: 22px 12px;
+    }
+
+}
